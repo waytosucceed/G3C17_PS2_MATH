@@ -1,0 +1,133 @@
+{
+  "heading": "G3_Multiplication Sentences",
+  "topics": [
+    {
+      "heading": "Multiplication Sentences",
+      "questions": [
+  
+  {
+    "questionNo": 1,
+    "question": [
+      "Alice prepared trays of cookies. Fill in the blank boxes to complete the addition and multiplication statement.<br><img width='55%' src='./assests/images/question/10.png'><br>______ × ______"
+    ],
+    "input": ["", ""],
+    "answer": ["4", "3"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Alice baked muffins in batches. Fill in the blank boxes to complete the addition and multiplication statement.<br><img width='40%' src='./assests/images/question/12.png'><br>______ × ______"
+    ],
+    "input": ["", ""],
+    "answer": ["3", "5"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Alice placed cupcakes on trays. Fill in the blank boxes to complete the addition and multiplication statement.<br><img width='45%' src='./assests/images/question/14.png'><br>______ × ______"
+    ],
+    "input": ["", ""],
+    "answer": ["4", "4"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "The customers made croissants. Fill in the blank boxes to complete the addition and multiplication statement.<br><img width='45%' src='./assests/images/question/16.png'><br>______ × ______"
+    ],
+    "input": ["", ""],
+    "answer": ["2", "9"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Alice packed the cookies for a customer. Fill in the blank boxes to complete the addition and multiplication statement.<br><img width='45%' src='./assests/images/question/18.png'><br>______ × ______"
+    ],
+    "input": ["", ""],
+    "answer": ["3", "6"]
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Alice made sandwiches. Fill in the blank boxes to complete the addition and multiplication statement.<br><img width='35%' src='./assests/images/question/20.png'><br>______ × ______"
+    ],
+    "input": ["", ""],
+    "answer": ["5", "4"]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Alice placed pies on the trays. Fill in the blank boxes to complete the addition and multiplication statement.<br><img width='55%' src='./assests/images/question/22.png'><br>______ × ______"
+    ],
+    "input": ["", ""],
+    "answer": ["4", "7"]
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Alice made pastries. Fill in the blank boxes to complete the addition and multiplication statement.<br><img width='45%' src='./assests/images/question/24.png'><br>______ × ______"
+    ],
+    "input": ["", ""],
+    "answer": ["3", "6"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Alice distributed candies among the customers. Fill in the blank boxes to complete the addition and multiplication statement.<br><img width='45%' src='./assests/images/question/26.png'><br>______ × ______"
+    ],
+    "input": ["", ""],
+    "answer": ["3", "8"]
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Alice set tea cups on the table. Fill in the blank boxes to complete the addition and multiplication statement.<br><img width='55%' src='./assests/images/question/28.png'><br>______ × ______"
+    ],
+    "input": ["", ""],
+    "answer": ["2", "9"]
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "During the bakery class, Alice gave each learner an equal number of whisk. Fill in the blank boxes to complete the multiplication statement.<br><img width='45%' src='./assests/images/question/30.png'><br>______ × ______  =  ______"
+    ],
+    "input": ["", "", ""],
+    "answer": ["4", "3", "12"]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Each learner received an equal number of cookie cutters to shape their dough. Fill in the blank boxes to complete the addition and multiplication statement.<br><img width='45%' src='./assests/images/question/32.png'><br>______ × ______ = ______"
+    ],
+    "input": ["", "", ""],
+    "answer": ["3", "9", "27"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "They prepared boxes of chocolates for the bakery class. Fill in the blank boxes to complete the multiplication statement.<br><img width='35%' src='./assests/images/question/34.png'><br>______ × ______ = ______"
+    ],
+    "input": ["", "", ""],
+    "answer": ["5", "9", "45"]
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Alice baked cakes in equal batches. Fill in the blank boxes to complete the multiplication statement.<br><img width='55%' src='./assests/images/question/36.png'><br>______ × ______ = ______"
+    ],
+    "input": ["", "", ""],
+    "answer": ["4", "8", "32"]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Alice packed boxes of muffins for her customers. Fill in the blank boxes to complete the multiplication statement.<br><img width='55%' src='./assests/images/question/38.png'><br>______ × ______ = ______"
+    ],
+    "input": ["", "", ""],
+    "answer": ["5", "6", "30"]
+  }
+
+]
+
+    }
+  ]
+}
